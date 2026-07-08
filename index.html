@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamalesh — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="port.css">
+</head>
+<body>
+ 
+<!-- Mobile nav toggle (CSS-only, no JS) -->
+<input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+ 
+<header class="navbar">
+  <a href="#home" class="logo"><span class="first-letter">K</span><span class="dot"></span></a>
+ 
+  <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </label>
+ 
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skill">Skill</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+ 
+<main>
+ 
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+      <h1>Hi, I'm <span class="accent">Kamalesh</span></h1>
+      <p class="role">Computer Science Student &amp; Aspiring Developer</p>
+      <p class="hero-sub">
+        I build clean, thoughtful digital experiences and I'm always looking for the
+        next interesting problem to solve. Take a look at my work below.
+      </p>
+      <div class="hero-actions">
+        <a href="#project" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--ghost">Get In Touch</a>
+      </div>
+    </div>
+ 
+    <div class="hero-photo">
+      <div class="photo-glow"></div>
+      <div class="photo-frame">
+        <!-- Replace the src below with your own photo, e.g. src="kamalesh.jpg" -->
+        <img src="./images/1000086325.png" alt="Photo of Kamalesh" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-fallback">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="78" r="38" fill="#3A4258"/>
+            <path d="M30 190 C30 130 170 130 170 190 Z" fill="#3A4258"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="tag-label">01 · ABOUT ME</span>
+      <h2>A little about me</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm Kamalesh, a computer science student who enjoys turning ideas into working
+        products — whether that's a web app, a small tool, or a well-designed interface.
+        I care about writing clean code and building things that are genuinely useful,
+        not just functional. Replace this paragraph with your own story: what drives you,
+        what you're studying, and what kind of work excites you most.
+      </p>
+      <ul class="fact-list">
+        <li><span>Name</span>Kamalesh</li>
+        <li><span>Course</span>Bsc.Information Technology / major</li>
+        <li><span>Location</span>Tiruppur</li>
+        <li><span>Interests</span>HTML,CSS</li>
+      </ul>
+    </div>
+  </section>
+ 
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <span class="tag-label">02 · EDUCATION</span>
+      <h2>My academic background</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2024 — Present</span>
+          <h3>Bsc.Information Technology </h3>
+          <p>KPRCAS / Bharathiar University — 70%.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2023 — 2024</span>
+          <h3>Higher Secondary Education</h3>
+          <p>Universal matriculation higher secondary school — 85%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SKILL -->
+  <section class="section" id="skill">
+    <div class="section-head">
+      <span class="tag-label">03 · SKILLS</span>
+      <h2>What I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Languages</h4>
+        <div class="bar-group">
+          <div class="bar"><span>C / C++</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div></div>
+          <div class="bar"><span>Python</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div></div>
+          <div class="bar"><span>Java</span><div class="bar-track"><div class="bar-fill" style="width:70%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Web Development</h4>
+        <div class="bar-group">
+          <div class="bar"><span>HTML / CSS</span><div class="bar-track"><div class="bar-fill" style="width:90%"></div></div></div>
+          <div class="bar"><span>JavaScript</span><div class="bar-track"><div class="bar-fill" style="width:75%"></div></div></div>
+          <div class="bar"><span>React</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Tools &amp; Others</h4>
+        <div class="chip-row">
+          <span class="chip">Git &amp; GitHub</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">VS Code</span>
+          <span class="chip">Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- PROJECT -->
+  <section class="section" id="project">
+    <div class="section-head">
+      <span class="tag-label">04 · PROJECTS</span>
+      <h2>Things I've built</h2>
+    </div>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-thumb">01</div>
+        <h3>Project Title One</h3>
+        <p>A short, clear description of the problem this project solves and what you used to build it.</p>
+        <div class="chip-row">
+          <span class="chip chip--sm">React</span>
+          <span class="chip chip--sm">Node.js</span>
+        </div>
+        <a href="#" class="project-link">View Project →</a>
+      </article>
+      <article class="project-card">
+        <div class="project-thumb">02</div>
+        <h3>Project Title Two</h3>
+        <p>What the project does, why you built it, and any interesting challenge you solved.</p>
+        <div class="chip-row">
+          <span class="chip chip--sm">Python</span>
+          <span class="chip chip--sm">MySQL</span>
+        </div>
+        <a href="#" class="project-link">View Project →</a>
+      </article>
+      <article class="project-card">
+        <div class="project-thumb">03</div>
+        <h3>Project Title Three</h3>
+        <p>A third project — ideally one that shows off a different skill set than the two above.</p>
+        <div class="chip-row">
+          <span class="chip chip--sm">Java</span>
+          <span class="chip chip--sm">Android</span>
+        </div>
+        <a href="#" class="project-link">View Project →</a>
+      </article>
+    </div>
+  </section>
+ 
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <div class="section-head">
+      <span class="tag-label">05 · CONTACT</span>
+      <h2>Let's connect</h2>
+    </div>
+    <p class="contact-sub">
+      Have an opportunity, project, or question in mind? I'd love to hear from you.
+    </p>
+ 
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="contact-row-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:kamalesh@email.com">kamaleshs13072007@email.com</a>
+        </div>
+        <div class="contact-row-item">
+          <span class="contact-label">Phone</span>
+          <a href="tel:+919363982159">+91 93639 82159 </a>
+        </div>
+        <div class="contact-row-item">
+          <span class="contact-label">Location</span>
+          <span>Tiruppur, India</span>
+        </div>
+        <div class="social-row">
+          <a href="#" class="social-pill">LinkedIn</a>
+          <a href="#" class="social-pill">GitHub</a>
+          <a href="#" class="social-pill">Resume</a>
+        </div>
+      </div>
+ 
+      <!-- Note: this form is styled only. Add a backend or JS (e.g. Formspree, EmailJS) to make it functional. -->
+      <form class="contact-form">
+        <label>Name
+          <input type="text" name="name" placeholder="Your name">
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="you@email.com">
+        </label>
+        <label>Message
+          <textarea name="message" rows="4" placeholder="Say hello..."></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+      </form>
+    </div>
+  </section>
+ 
+  <footer class="footer">
+    <p>© 2026 Kamalesh. Built with HTML &amp; CSS.</p>
+  </footer>
+ 
+</main>
+ 
+</body>
+</html>
